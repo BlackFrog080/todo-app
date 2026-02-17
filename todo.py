@@ -10,6 +10,13 @@ def list_todos():
     for i, task in enumerate(todos, 1):
         print(f"{i}. {task}")
 
+def complete_todo(index):
+    if 0 <= index < len(todos):
+        todos[index] = f"[DONE] {todos[index]}"
+        print(f"Oznaczono jako wykonane: {todos[index]}")
+    else:
+        print("Nieprawidłowy indeks")
+
 if __name__ == "__main__":
     add_todo("Nauczyć się Git")
     list_todos()
