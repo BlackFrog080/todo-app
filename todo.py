@@ -24,4 +24,9 @@ def complete_todo(index):
 
 if __name__ == "__main__":
     add_todo("Nauczyć się Git")
+    add_todo("Zrobić projekt")
+    list_todos()
+    complete_todo(0)
+    list_todos()
+    remove_todo(1)
     list_todos()
