@@ -14,6 +14,11 @@ def remove_todo(index):
     if 0 <= index < len(todos):
         removed = todos.pop(index)
         print(f"Usunięto: {removed}")
+
+def complete_todo(index):
+    if 0 <= index < len(todos):
+        todos[index] = f"[DONE] {todos[index]}"
+        print(f"Oznaczono jako wykonane: {todos[index]}")
     else:
         print("Nieprawidłowy indeks")
 
